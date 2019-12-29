@@ -19,11 +19,14 @@ npm install --save-dev css-loader
 
 Update `webpack.common.js` as follows.
 
+Add ".mjs" in front of `extentions` section.
 
 ```
     extensions: [".mjs", ".ts", ".tsx", ".js", ".jsx"]
 ```
- 
+
+Add configuration of `css-loader`.
+
 ```
   module: {
     rules: [
