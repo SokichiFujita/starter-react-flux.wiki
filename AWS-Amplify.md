@@ -8,10 +8,10 @@ Install two Amplify clients.
 npm install --save aws-amplify aws-amplify-react
 ```
 
-Install `css-loader` for authentication feature of `aws-amplify-react`.
+Install `style-loader` abd `css-loader` for UI components of AWS Amplify.
 
 ```
-npm install --save-dev css-loader 
+npm install --save-dev style-loader css-loader 
 ```
 
 
@@ -22,10 +22,10 @@ Update `webpack.common.js` as follows.
 Add `.mjs"` **in front of** `extentions` section.
 
 ```
-    extensions: [".mjs", ".ts", ".tsx", ".js", ".jsx"]
+    extensions: [".mjs", ".ts", ".tsx", ".js", ".jsx"] //`.mjs` should be placed top in the array
 ```
 
-Add configuration of `css-loader`.
+Add configuration of `style-loader`, `css-loader`.
 
 ```
   module: {
@@ -35,10 +35,10 @@ Add configuration of `css-loader`.
         exclude: [path.resolve(__dirname, "node_modules")],
         loader: "babel-loader"
       },
-      { // FROM THIS
+      {
         test: /\.css$/,
-        use: ["css-loader"]
-      } // TO THIS
+        use: ["style-loader", "css-loader"] //Please use this order.
+      }
     ]
   },
 ```
