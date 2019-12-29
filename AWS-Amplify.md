@@ -42,3 +42,7 @@ Add configuration of `style-loader`, `css-loader`.
     ]
   },
 ```
+
+## For AWS AppSync (GraphQL)
+
+- Currently `amplify-cli` has a bug of the GraphQL code generation. Please rename the directory `app` with `src` and related configuration of `package.json` and `webpack.common.js`.
