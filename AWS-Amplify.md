@@ -1,31 +1,22 @@
 # How to add AWS Amplify to Starter-React-Flux
 
-## Install
+## Installation
 
-Install two Amplify clients.
+1. Install Amplify modules.
 
 ```
 npm install --save aws-amplify aws-amplify-react
 ```
 
-Install `style-loader` abd `css-loader` for UI components of AWS Amplify.
+Install `style-loader` abd `css-loader` for aws-amplify-react which is React components of AWS Amplify.
 
 ```
 npm install --save-dev style-loader css-loader 
 ```
 
-
 ## Configure
 
-Update `webpack.common.js` as follows.
-
-Add `.mjs"` **in front of** `extentions` section.
-
-```
-    extensions: [".mjs", ".ts", ".tsx", ".js", ".jsx"] //`.mjs` should be placed top in the array
-```
-
-Add configuration of `style-loader`, `css-loader`.
+2. Add configuration of `style-loader` and `css-loader` which are used in aws-amplify-react.
 
 ```
   module: {
